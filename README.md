@@ -1,9 +1,4 @@
 # 👋 Hi, I'm Krishnamohan
-
-[![GitHub followers](https://img.shields.io/github/followers/indvestorkm?label=Follow&style=social)](https://github.com/indvestorkm)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/your-profile)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat&logo=twitter)](https://twitter.com/your-profile)
-
 Welcome to my GitHub! I'm passionate about **data, financial markets, and building useful tools for investors**.
 
 ---
